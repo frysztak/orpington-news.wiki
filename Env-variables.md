@@ -7,4 +7,4 @@ Docker image supports the following env variables:
 - `DB_NAME` - database name. defaults to `postgres`
 - `COOKIE_SECRET` - magic string used to sign cookies. **required**. must be at least 32 characters long. you can use `openssl rand -base64 32` to generate it
 - `COOKIE_SECRET_FILE` - alternative for `COOKIE_SECRET`. same as `DB_PASS`/`DB_PASS_FILE` pair
-- `APP_URL` - public URL of deployed application (e.g. `https://news.example.com`)
+- `APP_URL` - public URL of deployed application (e.g. `https://news.example.com`). **required**
